@@ -10,6 +10,5 @@ $result = \Instagram::createMediaComment($token, $mediaId, $comment);
 
 ### Remove a comment either on the authenticated user's media object or authored by the authenticated user.
 ```php
-deleteMediaComment($token, $mediaId, $commentId)
-$result = \Instagram::
+$result = \Instagram::deleteMediaComment($token, $mediaId, $commentId)
 ```
