@@ -1,3 +1,6 @@
+## Documentation
+### Table of contents
+
 ## Users
   * Get the most recent media published by the owner of the access_token.
   * Get the list of recent media liked by the owner of the access_token.
